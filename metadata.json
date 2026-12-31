@@ -1,0 +1,6 @@
+{
+  "name": "TD-3T Digital Delay",
+  "description": "Offline-capable DD-3T-inspired digital delay pedal with real-time microphone monitoring, strictly silent WAV recording, MP3/WAV file processing, and downloadable Android Kotlin + C++ Oboe source project.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

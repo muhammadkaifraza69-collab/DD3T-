@@ -1,0 +1,198 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oxanium", "DM Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #0b0c0f;
+    color: #e6e9ef;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior-y: contain;
+    touch-action: manipulation;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  [role="slider"]:focus-visible {
+    outline: 2px solid #12c4f4;
+    outline-offset: 2px;
+  }
+}
+
+/* Exact warm silver / ivory / light champagne metallic stompbox body */
+.dd3t-body-champagne {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(162, 152, 138, 0.52) 0%,
+      rgba(244, 240, 232, 0.55) 4%,
+      rgba(224, 217, 205, 0.22) 14%,
+      rgba(232, 226, 215, 0.14) 50%,
+      rgba(220, 213, 200, 0.22) 86%,
+      rgba(244, 240, 232, 0.52) 96%,
+      rgba(155, 145, 131, 0.56) 100%
+    ),
+    linear-gradient(
+      180deg,
+      #ebe6dc 0%,
+      #dfd8ca 16%,
+      #d6cebf 50%,
+      #cfc7b8 84%,
+      #bdb5a6 100%
+    );
+  box-shadow:
+    inset 0 2px 2px rgba(255, 253, 248, 0.88),
+    inset 0 -4px 8px rgba(74, 66, 56, 0.4),
+    inset 2px 0 3px rgba(255, 253, 248, 0.55),
+    inset -2px 0 4px rgba(84, 76, 65, 0.34),
+    0 24px 48px -14px rgba(0, 0, 0, 0.85),
+    0 8px 18px -6px rgba(0, 0, 0, 0.72);
+}
+
+/* Upper housing section housing the black control panel */
+.dd3t-upper-shell {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(155, 146, 132, 0.46) 0%,
+      rgba(247, 243, 236, 0.6) 5%,
+      rgba(228, 221, 210, 0.2) 18%,
+      rgba(224, 217, 205, 0.2) 82%,
+      rgba(247, 243, 236, 0.55) 95%,
+      rgba(148, 139, 125, 0.5) 100%
+    ),
+    linear-gradient(180deg, #e7e1d6 0%, #dad3c5 65%, #ccc4b5 100%);
+  box-shadow:
+    inset 0 2px 2px rgba(255, 253, 248, 0.92),
+    inset 0 -3px 5px rgba(84, 75, 62, 0.32),
+    0 2px 4px rgba(0, 0, 0, 0.18);
+}
+
+/* Iconic black rectangular upper control panel with thin metallic silver rim */
+.dd3t-black-panel {
+  background:
+    linear-gradient(180deg, #0b0c0e 0%, #050506 24%, #030304 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.16),
+    inset 0 0 0 1px rgba(210, 204, 193, 0.35),
+    0 0 0 1.5px rgba(226, 220, 210, 0.72),
+    0 2px 5px rgba(0, 0, 0, 0.55);
+}
+
+/* Horizontal physical step crease separating upper panel from lower deck */
+.dd3t-mid-seam {
+  background: linear-gradient(
+    180deg,
+    rgba(95, 87, 74, 0.52) 0%,
+    rgba(255, 252, 244, 0.78) 42%,
+    rgba(204, 196, 181, 0.45) 100%
+  );
+}
+
+/* Side-mounted chrome/nickel 1/4" jack nuts */
+.dd3t-jack-left {
+  background: linear-gradient(
+    180deg,
+    #1f2228 0%,
+    #d4d8df 18%,
+    #6b7280 42%,
+    #f1f5f9 62%,
+    #3f4652 84%,
+    #111317 100%
+  );
+  box-shadow:
+    inset 1px 0 1px rgba(255, 255, 255, 0.65),
+    -2px 2px 4px rgba(0, 0, 0, 0.65);
+}
+
+.dd3t-jack-right {
+  background: linear-gradient(
+    180deg,
+    #1f2228 0%,
+    #d4d8df 18%,
+    #6b7280 42%,
+    #f1f5f9 62%,
+    #3f4652 84%,
+    #111317 100%
+  );
+  box-shadow:
+    inset -1px 0 1px rgba(255, 255, 255, 0.65),
+    2px 2px 4px rgba(0, 0, 0, 0.65);
+}
+
+/* Large black rubber foot pad occupying lower half */
+.dd3t-foot-pad {
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 2px,
+      rgba(0, 0, 0, 0.16) 2px,
+      rgba(0, 0, 0, 0.16) 4px
+    ),
+    radial-gradient(110% 90% at 50% 8%, #181a1e 0%, #07080a 48%, #020203 100%);
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.13),
+    inset 0 -3px 6px rgba(0, 0, 0, 0.92),
+    inset 2px 0 3px rgba(255, 255, 255, 0.05),
+    inset -2px 0 3px rgba(255, 255, 255, 0.05),
+    0 0 0 2px rgba(176, 168, 154, 0.8),
+    0 4px 10px rgba(0, 0, 0, 0.55);
+}
+
+.dd3t-foot-pad[data-pressed="true"],
+.dd3t-foot-pad:active {
+  box-shadow:
+    inset 0 4px 9px rgba(0, 0, 0, 0.95),
+    inset 0 1px 1px rgba(255, 255, 255, 0.06),
+    0 0 0 2px rgba(162, 154, 140, 0.72),
+    0 1px 3px rgba(0, 0, 0, 0.65);
+}
+
+/* Protruding bottom-center black rounded rectangular footswitch cap */
+.dd3t-bottom-switch {
+  background: linear-gradient(180deg, #1b1d22 0%, #060708 62%, #000000 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.16),
+    0 5px 10px rgba(0, 0, 0, 0.85);
+}
+
+/* Clean dark stage backdrop framing the champagne pedal sharply */
+.pedalboard-stage {
+  background:
+    radial-gradient(800px 540px at 32% 24%, rgba(20, 184, 232, 0.08), transparent 65%),
+    radial-gradient(640px 440px at 78% 80%, rgba(15, 23, 42, 0.4), transparent 70%),
+    linear-gradient(180deg, #0d0e11 0%, #08090b 100%);
+}
+
+/* Compact futuristic blue ink styling for Digital Delay & DD-3T */
+.dd3t-blue-ink {
+  color: #166cb0;
+  text-shadow:
+    0 0 0.5px rgba(10, 56, 98, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.studio-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 3px;
+}
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}
